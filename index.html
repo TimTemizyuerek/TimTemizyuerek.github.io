@@ -2,6 +2,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <title> Tim Temizyürek </title>
   <style>
     /* General styles */
@@ -79,6 +80,23 @@
     .highlight {
       color: rgb(116, 116, 116); /* custom color for specific elements */
     }
+
+    .contact-icons {
+      text-align: center;               /* replaces the inline style on the <p> */
+    }
+    .contact-icons a {
+      color: rgb(67 138 74);            /* same green as the navbar (white would be invisible on the white card) */
+      font-size: 2rem;
+      margin: 0 0.7rem;
+      text-decoration: none;
+      display: inline-block;            /* lets the hover scaling work */
+      transition: transform 0.2s, color 0.2s;
+    }
+    .contact-icons a:hover {
+      color: rgb(40 100 46);            /* slightly darker green on hover */
+      transform: scale(1.15);
+    }
+    
     /* MOBILE STYLES */
     @media (max-width: 768px) {
       section {
@@ -294,13 +312,13 @@
 
   <!-- Contact Section -->
   <section id="contact">
-    <p style="text-align: center;">
-    <a href="mailto:t.temizyurek@uq.edu.au">Email</a> |
-    <a href="https://scholar.google.com/citations?user=n2kBI1YAAAAJ&hl=en"> Scholar</a> |
-    <a href="https://bsky.app/profile/timtemizyurek.bsky.social"> BlueSky</a> |
-    <a href="https://github.com/TimTemizyuerek"> GitHub</a> |
-    <a href="https://orcid.org/0000-0003-0403-549X"> ORCiD</a> |
-    <a href="https://www.linkedin.com/in/tim-temizy%C3%BCrek-6b03a6326/">LinkedIn</a>
+    <p class="contact-icons">
+      <a href="mailto:t.temizyurek@uq.edu.au" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://scholar.google.com/citations?user=n2kBI1YAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a>
+      <a href="https://bsky.app/profile/timtemizyurek.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky" title="Bluesky"><i class="fa-brands fa-bluesky"></i></a>
+      <a href="https://github.com/TimTemizyuerek" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://orcid.org/0000-0003-0403-549X" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID"><i class="fa-brands fa-orcid"></i></a>
+      <a href="https://www.linkedin.com/in/tim-temizy%C3%BCrek-6b03a6326/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
     </p>
   </section>
 

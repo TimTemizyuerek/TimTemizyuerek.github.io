@@ -96,6 +96,9 @@
       color: rgb(40 100 46);            /* slightly darker green on hover */
       transform: scale(1.15);
     }
+
+    .photo-right { float: right; width: 220px; margin-left: 2rem; }
+    .photo-left  { float: left;  width: 300px; margin-right: 2rem; }
     
     /* MOBILE STYLES */
     @media (max-width: 768px) {
@@ -103,6 +106,27 @@
         width: 95%;
         padding: 1rem;
         margin: 1.5rem auto;
+        scroll-margin-top: 4rem; 
+
+        /* navbar: compact, and takes up its own space instead of floating over the content */
+      nav {
+        position: sticky;
+        gap: 0.7rem;
+        padding: 0.6rem 0.4rem;
+        font-size: 0.75rem;
+      }
+
+      /* photos: centred above the text instead of floating beside it */
+      .photo-right, .photo-left {
+        float: none;
+        display: block;
+        width: 70%;
+        max-width: 260px;
+        margin: 0 auto 1rem auto;
+      }
+
+      /* justified text leaves big gaps in a narrow column (the icon row stays centred) */
+      section p:not(.contact-icons) { text-align: left !important; }
       }
     }
   </style>

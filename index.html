@@ -86,8 +86,8 @@
     }
     .contact-icons a {
       color: rgb(67 138 74);            /* same green as the navbar (white would be invisible on the white card) */
-      font-size: 2rem;
-      margin: 0 0.7rem;
+      font-size: 1.5rem;
+      margin: 0 0.5rem;
       text-decoration: none;
       display: inline-block;            /* lets the hover scaling work */
       transition: transform 0.2s, color 0.2s;
@@ -97,8 +97,14 @@
       transform: scale(1.15);
     }
 
-    .photo-right { float: right; width: 220px; margin-left: 2rem; }
-    .photo-left  { float: left;  width: 300px; margin-right: 2rem; }
+    .photo-right, .photo-left {
+  float: none;
+  display: block;
+  width: 100%;          /* same width as the text column */
+  max-width: none;
+  height: auto;
+  margin: 0 0 1rem 0;   /* no side margins, so the edges line up with the text */
+  }
     
     /* MOBILE STYLES */
     @media (max-width: 768px) {

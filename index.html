@@ -97,14 +97,8 @@
       transform: scale(1.15);
     }
 
-    .photo-right, .photo-left {
-  float: none;
-  display: block;
-  width: 100%;          /* same width as the text column */
-  max-width: none;
-  height: auto;
-  margin: 0 0 1rem 0;   /* no side margins, so the edges line up with the text */
-  }
+    .photo-right { float: right; width: 220px; margin-left: 2rem; }
+    .photo-left  { float: left;  width: 300px; margin-right: 2rem; }
     
     /* MOBILE STYLES */
     @media (max-width: 768px) {
@@ -134,7 +128,7 @@
       /* justified text leaves big gaps in a narrow column (the icon row stays centred) */
       section p:not(.contact-icons) { text-align: left !important; }
       }
-    }
+    
   </style>
 </head>
 <body>
